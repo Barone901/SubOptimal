@@ -1,0 +1,19 @@
+2026-12-17T16:31:50+01:00 · ENT-04 · PASS
+Edit pri Design review zmenil koniec z 09:30 na 09:45 a náhľad z 30 na 45 min. Uložený riadok aj nový výpis po F5 uvádzali 09:00–09:45 a 45 min.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1739 text [účet] (user)
+1743 button Account ID: account-btn
+1744 button Logout
+1746 button TRACKER
+1747 button ENTRIES
+1748 button REPORTS
+1749 button CUSTOMERS
+1764 data item (item) ZTS Orion
+1765 data item (item) 2026-03-10
+1766 data item (item) 09:00
+1767 data item (item) 09:45
+1768 data item (item) 45
+1769 data item (item) Design review
+1770 data item (item) Edit Delete
+

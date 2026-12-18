@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Database & persistent data
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local ZTS automation databases, traces and reports
+automation/.qa/

@@ -1,0 +1,38 @@
+2026-12-17T18:15:25+01:00 · ENT-02 · Pozorovanie
+Pri 23:55 až 00:05 bol náhľad 10 min.
+
+Výber z prístupného textu okna Chrome
+619 table ID: entries-table
+621 data item (column header) CUSTOMER
+622 data item (column header) DATE▼
+623 data item (column header) FROM
+624 data item (column header) TO
+625 data item (column header) MINUTES
+626 data item (column header) DESCRIPTION
+627 data item (column header) ACTIONS
+630 combo box (settable, string) Value: ZTS Orion ID: add-entry-customer
+632 text field (edit) (settable, string) What are you working on? Description: What are you working on? Value: Midnight handover ID: add-entry-desc
+663 text 10 min
+657 button Save
+658 button Cancel
+
+2026-12-17T18:15:31+01:00 · ENT-02 · PASS
+Čas 23:55–00:05 dal v náhľade aj po uložení 10 min (5 + 5). Riadok Midnight handover zachoval dátum 10. 3. 2026.
+
+Výber z prístupného textu okna Chrome
+619 table ID: entries-table
+621 data item (column header) CUSTOMER
+622 data item (column header) DATE▼
+623 data item (column header) FROM
+624 data item (column header) TO
+625 data item (column header) MINUTES
+626 data item (column header) DESCRIPTION
+627 data item (column header) ACTIONS
+665 data item (item) ZTS Orion
+666 data item (item) 2026-03-10
+667 data item (item) 23:55
+668 data item (item) 00:05
+669 data item (item) 10
+670 data item (item) Midnight handover
+671 data item (item) Edit Delete
+

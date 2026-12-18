@@ -1,0 +1,166 @@
+[
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "account": "A",
+    "time": "2026-12-17T16:24:32.4949846+01:00",
+    "status": 200,
+    "body": {
+      "id": 21,
+      "role": "user"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "account": "B",
+    "time": "2026-12-17T16:24:35.3750529+01:00",
+    "status": 200,
+    "body": {
+      "id": 22,
+      "role": "user"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/customers",
+    "account": "A",
+    "fields": {
+      "name": "ZTS Orion"
+    },
+    "time": "2026-12-17T16:24:39.6214625+01:00",
+    "status": 200,
+    "body": {
+      "id": 5,
+      "name": "ZTS Orion"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/customers",
+    "account": "B",
+    "fields": {
+      "name": "ZTS Vega"
+    },
+    "time": "2026-12-17T16:24:43.3321796+01:00",
+    "status": 200,
+    "body": {
+      "id": 6,
+      "name": "ZTS Vega"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/entries",
+    "account": "A",
+    "fields": {
+      "customer_id": 5,
+      "date": "2026-03-10",
+      "time_from": "09:00",
+      "time_to": "09:30",
+      "minutes": 30,
+      "description": "Orion work"
+    },
+    "time": "2026-12-17T16:24:46.2993124+01:00",
+    "status": 200,
+    "body": {
+      "id": 5,
+      "date": "2026-03-10",
+      "time_from": "09:00",
+      "time_to": "09:30",
+      "minutes": 30,
+      "description": "Orion work",
+      "customer_id": 5,
+      "customer_name": "ZTS Orion"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/entries",
+    "account": "B",
+    "fields": {
+      "customer_id": 6,
+      "date": "2026-03-10",
+      "time_from": "09:00",
+      "time_to": "09:30",
+      "minutes": 30,
+      "description": "Vega work"
+    },
+    "time": "2026-12-17T16:24:50.5182031+01:00",
+    "status": 200,
+    "body": {
+      "id": 6,
+      "date": "2026-03-10",
+      "time_from": "09:00",
+      "time_to": "09:30",
+      "minutes": 30,
+      "description": "Vega work",
+      "customer_id": 6,
+      "customer_name": "ZTS Vega"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers",
+    "account": "A",
+    "time": "2026-12-17T16:24:53.4792156+01:00",
+    "status": 200,
+    "body": [
+      {
+        "id": 5,
+        "name": "ZTS Orion"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/entries",
+    "account": "A",
+    "time": "2026-12-17T16:24:56.5511878+01:00",
+    "status": 200,
+    "body": [
+      {
+        "id": 5,
+        "date": "2026-03-10",
+        "time_from": "09:00",
+        "time_to": "09:30",
+        "minutes": 30,
+        "description": "Orion work",
+        "customer_id": 5,
+        "customer_name": "ZTS Orion"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers",
+    "account": "B",
+    "time": "2026-12-17T16:24:59.4470021+01:00",
+    "status": 200,
+    "body": [
+      {
+        "id": 6,
+        "name": "ZTS Vega"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/entries",
+    "account": "B",
+    "time": "2026-12-17T16:25:02.3487769+01:00",
+    "status": 200,
+    "body": [
+      {
+        "id": 6,
+        "date": "2026-03-10",
+        "time_from": "09:00",
+        "time_to": "09:30",
+        "minutes": 30,
+        "description": "Vega work",
+        "customer_id": 6,
+        "customer_name": "ZTS Vega"
+      }
+    ]
+  }
+]

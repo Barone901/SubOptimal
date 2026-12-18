@@ -1,0 +1,30 @@
+2026-12-17T18:11:41+01:00 · ENT-03 · Pozorovanie
+Po Save pri 10. 3. 2026, 09:00 a prázdnom To zostal otvorený Add Entry.
+
+Výber z prístupného textu okna Chrome
+353 table ID: entries-table
+355 data item (column header) CUSTOMER
+356 data item (column header) DATE▼
+357 data item (column header) FROM
+358 data item (column header) TO
+359 data item (column header) MINUTES
+360 data item (column header) DESCRIPTION
+361 data item (column header) ACTIONS
+364 combo box (settable, string) Value: ZTS Orion ID: add-entry-customer
+366 text field (edit) (settable, string) What are you working on? Description: What are you working on? ID: add-entry-desc
+391 button Save
+392 button Cancel
+
+2026-12-17T18:11:45+01:00 · ENT-03 · PASS
+Save s prázdnym To neuzavrelo formulár. Po Cancel v Entries zostala len hlavička bez riadkov.
+
+Výber z prístupného textu okna Chrome
+353 table ID: entries-table
+355 data item (column header) CUSTOMER
+356 data item (column header) DATE▼
+357 data item (column header) FROM
+358 data item (column header) TO
+359 data item (column header) MINUTES
+360 data item (column header) DESCRIPTION
+361 data item (column header) ACTIONS
+

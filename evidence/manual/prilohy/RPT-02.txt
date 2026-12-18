@@ -1,0 +1,19 @@
+2026-12-17T16:30:44+01:00 · RPT-02 · PASS
+V Entries bolo 30 min. V exporte UTF-8 s BOM mal jediný dátový riadok šesť polí, Minutes bolo 30 a posledné pole bolo "Review, ""handover""". Čiarka ostala súčasťou popisu.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1411 text [účet] (user)
+1415 button Account ID: account-btn
+1416 button Logout
+1418 button TRACKER
+1419 button ENTRIES
+1420 button REPORTS
+1421 button CUSTOMERS
+1436 data item (item) ZTS Orion
+1437 data item (item) 2026-03-10
+1438 data item (item) 09:00
+1439 data item (item) 09:30
+1440 data item (item) 30
+1441 data item (item) Review, "handover"
+1442 data item (item) Edit Delete
+

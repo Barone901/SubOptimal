@@ -1,0 +1,36 @@
+2026-12-17T16:32:31+01:00 · CUS-02 · Pozorovanie
+Pred pokusom obsahoval účet zákazníka ZTS Orion a Linked appointment 09:00–09:30, 30 min. Delete otvoril dialóg Delete this customer?
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1848 text Delete this customer?
+1852 button OK
+1853 button Cancel
+The focused UI element is 1848 text Delete this customer?.
+
+2026-12-17T18:10:26+01:00 · CUS-02 · Pozorovanie
+Prvý pokus sa skončil pred potvrdením pre prerušenie servera. V novej databáze som opäť overil 30 min pri Linked appointment. Po Delete a OK sa zobrazilo Cannot delete customer: there are entries referencing it.
+
+Výber z prístupného textu okna Chrome
+197 text Cannot delete customer: there are entries referencing it
+The focused UI element is 197 text Cannot delete customer: there are entries referencing it.
+
+2026-12-17T18:10:39+01:00 · CUS-02 · PASS
+Aplikácia po potvrdení odmietla vymazanie pre existujúce väzby. Po F5 zostal ZTS Orion v Customers a v Entries bol pôvodný Linked appointment 09:00–09:30, 30 min.
+
+Výber z prístupného textu okna Chrome
+307 table ID: entries-table
+309 data item (column header) CUSTOMER
+310 data item (column header) DATE▼
+311 data item (column header) FROM
+312 data item (column header) TO
+313 data item (column header) MINUTES
+314 data item (column header) DESCRIPTION
+315 data item (column header) ACTIONS
+317 data item (item) ZTS Orion
+318 data item (item) 2026-03-10
+319 data item (item) 09:00
+320 data item (item) 09:30
+321 data item (item) 30
+322 data item (item) Linked appointment
+323 data item (item) Edit Delete
+

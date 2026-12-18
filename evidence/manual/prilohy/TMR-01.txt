@@ -1,0 +1,23 @@
+2026-12-17T16:21:54+01:00 · TMR-01 · Pozorovanie
+Start pri Select customer vyvolal hlásenie Please select a customer.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+129 text Please select a customer
+The focused UI element is 129 text Please select a customer.
+
+2026-12-17T16:22:01+01:00 · TMR-01 · PASS
+Start bez zákazníka vyvolal Please select a customer. Po OK zostal čas 00:00:00, viditeľný Start a bez možnosti Pause.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+161 text [účet] (user)
+165 button Account ID: account-btn
+166 button Logout
+168 button TRACKER
+169 button ENTRIES
+170 button REPORTS
+171 button CUSTOMERS
+172 text 00:00:00
+173 button START ID: btn-start
+175 combo box (settable, string) Value: Select customer ID: track-customer
+177 text field (edit) (settable, string) What are you working on? Description: What are you working on? ID: track-desc
+

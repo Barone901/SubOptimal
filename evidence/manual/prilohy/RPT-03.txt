@@ -1,0 +1,38 @@
+2026-12-17T18:12:30+01:00 · RPT-03 · Pozorovanie
+V náhľade 09:00–09:00 na 10. 3. 2026 sa zobrazilo 0 min.
+
+Výber z prístupného textu okna Chrome
+353 table ID: entries-table
+355 data item (column header) CUSTOMER
+356 data item (column header) DATE▼
+357 data item (column header) FROM
+358 data item (column header) TO
+359 data item (column header) MINUTES
+360 data item (column header) DESCRIPTION
+361 data item (column header) ACTIONS
+399 combo box (settable, string) Value: ZTS Orion ID: add-entry-customer
+401 text field (edit) (settable, string) What are you working on? Description: What are you working on? Value: Zero-minute checkpoint ID: add-entry-desc
+428 text 0 min
+426 button Save
+427 button Cancel
+
+2026-12-17T18:12:57+01:00 · RPT-03 · FAIL
+Pred aj po F5 bolo pri Zero-minute checkpoint 0 min. Export CSV mal pre rovnaký riadok v piatom stĺpci prázdny reťazec namiesto čísla 0. Potvrdené ZTS-01.
+
+Výber z prístupného textu okna Chrome
+458 table ID: entries-table
+460 data item (column header) CUSTOMER
+461 data item (column header) DATE▼
+462 data item (column header) FROM
+463 data item (column header) TO
+464 data item (column header) MINUTES
+465 data item (column header) DESCRIPTION
+466 data item (column header) ACTIONS
+468 data item (item) ZTS Orion
+469 data item (item) 2026-03-10
+470 data item (item) 09:00
+471 data item (item) 09:00
+472 data item (item) 0
+473 data item (item) Zero-minute checkpoint
+474 data item (item) Edit Delete
+

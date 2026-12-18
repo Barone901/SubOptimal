@@ -1,0 +1,16 @@
+2026-12-17T16:21:08+01:00 · AUTH-01 · PASS
+Po prihlásení sa zobrazil Tracker a meno zhodné s prideleným účtom s rolou user. Prihlasovací formulár zmizol.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+55 text [účet] (user)
+59 button Account ID: account-btn
+60 button Logout
+62 button TRACKER
+63 button ENTRIES
+64 button REPORTS
+65 button CUSTOMERS
+66 text 00:00:00
+67 button START ID: btn-start
+69 combo box (settable, string) Value: Select customer ID: track-customer
+71 text field (edit) (settable, string) What are you working on? Description: What are you working on? ID: track-desc
+

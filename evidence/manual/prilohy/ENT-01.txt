@@ -1,0 +1,38 @@
+2026-12-17T18:14:12+01:00 · ENT-01 · Pozorovanie
+Náhľad 09:00–09:01 ukázal 1 min.
+
+Výber z prístupného textu okna Chrome
+537 table ID: entries-table
+539 data item (column header) CUSTOMER
+540 data item (column header) DATE▼
+541 data item (column header) FROM
+542 data item (column header) TO
+543 data item (column header) MINUTES
+544 data item (column header) DESCRIPTION
+545 data item (column header) ACTIONS
+548 combo box (settable, string) Value: ZTS Orion ID: add-entry-customer
+550 text field (edit) (settable, string) What are you working on? Description: What are you working on? Value: One-minute handover ID: add-entry-desc
+581 text 1 min
+575 button Save
+576 button Cancel
+
+2026-12-17T18:14:17+01:00 · ENT-01 · PASS
+Pre 10. 3. 2026 a interval 09:00–09:01 zobrazil formulár 1 min. Po Save bol v Entries riadok One-minute handover s koncom 09:01 a jednou minútou.
+
+Výber z prístupného textu okna Chrome
+537 table ID: entries-table
+539 data item (column header) CUSTOMER
+540 data item (column header) DATE▼
+541 data item (column header) FROM
+542 data item (column header) TO
+543 data item (column header) MINUTES
+544 data item (column header) DESCRIPTION
+545 data item (column header) ACTIONS
+583 data item (item) ZTS Orion
+584 data item (item) 2026-03-10
+585 data item (item) 09:00
+586 data item (item) 09:01
+587 data item (item) 1
+588 data item (item) One-minute handover
+589 data item (item) Edit Delete
+

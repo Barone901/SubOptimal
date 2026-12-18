@@ -1,0 +1,60 @@
+2026-12-17T16:24:31+01:00 · TMR-02 · Pozorovanie
+Po 60,265 s na nezávislých stopkách som stlačil Pause. Displej ukázal 00:01:00 a Resume.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+288 text [účet] (user)
+292 button Account ID: account-btn
+293 button Logout
+295 button TRACKER
+296 button ENTRIES
+297 button REPORTS
+298 button CUSTOMERS
+555 text 00:01:00
+556 button RESUME ID: btn-resume
+304 text field (edit) (settable, string) What are you working on? Description: What are you working on? Value: Paused work ID: track-desc
+
+2026-12-17T16:26:31+01:00 · TMR-02 · Pozorovanie
+Pri Resume (180,303 s od štartu) bolo na displeji stále 00:01:00. Pauza podľa stopiek trvala 120,038 s.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+296 button ENTRIES
+298 button CUSTOMERS
+555 text 00:01:00
+557 button PAUSE ID: btn-pause
+315 button STOP ID: btn-stop
+302 combo box (settable, string) Value: ZTS Orion ID: track-customer
+304 text field (edit) (settable, string) What are you working on? Description: What are you working on? Value: Paused work ID: track-desc
+
+2026-12-17T16:27:29+01:00 · TMR-02 · Pozorovanie
+Pri Stop v čase 240,563 s (druhý úsek 60,260 s) som odčítal 00:02:00 a 2 min.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+296 button ENTRIES
+298 button CUSTOMERS
+797 text 00:02:00
+798 button START ID: btn-start
+302 combo box (settable, string) Value: ZTS Orion ID: track-customer
+304 text field (edit) (settable, string) What are you working on? Description: What are you working on? ID: track-desc
+812 text 2 min
+813 button Save
+814 button Discard
+
+2026-12-17T16:27:41+01:00 · TMR-02 · PASS
+Dva aktívne úseky po približne minúte oddelila 120-sekundová pauza. Čas počas pauzy zostal 00:01:00, Stop ukázal 2 min a po Save bol v Entries jediný riadok Paused work s 2 min. Riadok uvádzal 16:25–16:27, reálny štart bol približne 16:23.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+288 text [účet] (user)
+292 button Account ID: account-btn
+293 button Logout
+295 button TRACKER
+296 button ENTRIES
+297 button REPORTS
+298 button CUSTOMERS
+830 data item (item) ZTS Orion
+831 data item (item) 2026-12-17
+832 data item (item) 16:25
+833 data item (item) 16:27
+834 data item (item) 2
+835 data item (item) Paused work
+836 data item (item) Edit Delete
+

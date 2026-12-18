@@ -1,0 +1,52 @@
+[
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "account": "A",
+    "time": "2026-12-17T16:23:29.2103149+01:00",
+    "status": 200,
+    "body": {
+      "id": 19,
+      "role": "user"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/customers",
+    "account": "A",
+    "fields": {
+      "name": "ZTS Orion"
+    },
+    "time": "2026-12-17T16:23:32.2213516+01:00",
+    "status": 200,
+    "body": {
+      "id": 3,
+      "name": "ZTS Orion"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/entries",
+    "account": "A",
+    "fields": {
+      "customer_id": 3,
+      "date": "2026-03-10",
+      "time_from": "09:00",
+      "minutes": 30,
+      "description": "Orion work"
+    },
+    "time": "2026-12-17T16:23:35.9510580+01:00",
+    "status": 400,
+    "body": {
+      "error": "Missing required fields"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/entries",
+    "account": "A",
+    "time": "2026-12-17T16:23:39.2960736+01:00",
+    "status": 200,
+    "body": []
+  }
+]

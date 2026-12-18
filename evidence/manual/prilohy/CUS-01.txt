@@ -1,0 +1,6 @@
+2026-12-17T16:22:37+01:00 · CUS-01 · PASS
+Po pridaní ZTS Atlas a zmene cez Edit zostal v Customers jediný riadok ZTS Atlas North. Výber v Trackeri ponúkol nový názov bez pôvodného samostatného názvu.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+272 list item (selectable) ZTS Atlas North
+

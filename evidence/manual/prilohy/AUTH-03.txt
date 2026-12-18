@@ -1,0 +1,6 @@
+2026-12-17T16:21:19+01:00 · AUTH-03 · PASS
+Po Logout aj po F5 ostal dostupný iba prihlasovací formulár. Tracker a ostatné pracovné karty sa nezobrazili.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+92 button Login ID: login-btn
+

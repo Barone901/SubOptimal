@@ -1,0 +1,19 @@
+2026-12-17T16:31:18+01:00 · ENT-05 · PASS
+V dialógu Delete this entry? som zvolil Cancel. Po F5 bol v Entries stále jeden riadok Design review, 10. 3. 2026, 09:00–09:30, 30 min.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1611 text [účet] (user)
+1615 button Account ID: account-btn
+1616 button Logout
+1618 button TRACKER
+1619 button ENTRIES
+1620 button REPORTS
+1621 button CUSTOMERS
+1636 data item (item) ZTS Orion
+1637 data item (item) 2026-03-10
+1638 data item (item) 09:00
+1639 data item (item) 09:30
+1640 data item (item) 30
+1641 data item (item) Design review
+1642 data item (item) Edit Delete
+

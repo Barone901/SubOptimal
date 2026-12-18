@@ -1,0 +1,26 @@
+2026-12-17T16:29:28+01:00 · TMR-03 · Pozorovanie
+Pause po 60,313 s. Po F5 sa obnovilo 00:01:00, Resume, ZTS Orion a Reload checkpoint.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1159 button ENTRIES
+1161 button CUSTOMERS
+1162 text 00:01:00
+1163 button RESUME ID: btn-resume
+1164 button STOP ID: btn-stop
+1166 combo box (settable, string) Value: ZTS Orion ID: track-customer
+1168 text field (edit) (settable, string) What are you working on? Description: What are you working on? Value: Reload checkpoint ID: track-desc
+
+2026-12-17T16:29:44+01:00 · TMR-03 · PASS
+Po minúte, Pause a F5 ostali Resume, 00:01:00 a Reload checkpoint. Stop a Discard vynulovali časovač. Entries obsahovalo iba hlavičku, kontrolný GET vrátil 200 a [].
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1194 table ID: entries-table
+1195 data item (row)
+1196 data item (column header) CUSTOMER
+1197 data item (column header) DATE▼
+1198 data item (column header) FROM
+1199 data item (column header) TO
+1200 data item (column header) MINUTES
+1201 data item (column header) DESCRIPTION
+1202 data item (column header) ACTIONS
+

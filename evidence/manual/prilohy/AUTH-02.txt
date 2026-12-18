@@ -1,0 +1,7 @@
+2026-12-17T16:21:35+01:00 · AUTH-02 · PASS
+Pri nesprávnom hesle sa zobrazilo Invalid credentials. Namiesto pracovných kariet zostal otvorený formulár Login.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+92 button Login ID: login-btn
+94 text Invalid credentials
+

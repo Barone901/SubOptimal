@@ -1,0 +1,30 @@
+2026-12-17T16:30:06+01:00 · RPT-01 · Pozorovanie
+Entries ukázali Design review 30 min a Planning 75 min. Pri All Time a All Customers boli vo výkaze obe skupiny, počet 2 a 105 min (1h 45min).
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1220 button Logout
+1223 button ENTRIES
+1259 combo box (settable, string) Value: All Customers ID: report-customer
+1260 combo box (settable, string) Value: All Time ID: report-date-range
+1269 text 2
+1270 text 1h 45min
+1271 text 105
+1272 text ZTS Orion
+1287 data item (item) Design review
+1293 text ZTS Vega
+1308 data item (item) Planning
+
+2026-12-17T16:30:17+01:00 · RPT-01 · PASS
+All Customers zobrazil 2 práce a 105 min (30 + 75). Po výbere ZTS Vega ostala iba Planning, 1 práca, 75 min a skupina ZTS Orion zmizla.
+
+Výber z prístupného textu okna Chrome po kroku, názov účtu vynechaný
+1220 button Logout
+1223 button ENTRIES
+1259 combo box (settable, string) Value: ZTS Vega ID: report-customer
+1260 combo box (settable, string) Value: All Time ID: report-date-range
+1321 text 1
+1322 text 1h 15min
+1323 text 75
+1324 text ZTS Vega
+1339 data item (item) Planning
+
