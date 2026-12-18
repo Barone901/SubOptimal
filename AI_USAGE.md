@@ -12,14 +12,6 @@ Pri každom významnom použití AI uvádzame: úloha → poskytnutý kontext �
 
 Toto overenie nenahrádza manuálne vykonanie tímom. V správe je uvedené ako samostatný beh.
 
-## 2. Kontrola úplnosti práce podľa zadania (18. 12. 2026, Claude)
-
-- **Úloha:** Skontrolovať, či práca spĺňa zadanie, a porovnať verzie ClockClock-ZTS a SP_ZTS_Final.
-- **Poskytnutý kontext:** Zadanie semestrálnej práce, prezentácie z prednášok a cvičení a ZIP s oboma priečinkami projektu bez hesiel a databáz.
-- **Čo AI navrhla:** Zoznam chýbajúcich častí a postup ich doplnenia. Navrhla zlúčiť verzie tak, že základ je ClockClock-ZTS a z SP_ZTS_Final sa preberie `docs/defense.md`. Automatizované testy spustila trikrát na Linuxe s Chrome, výsledok bol vždy 19 PASS a RPT-03 FAIL. Pripravila prázdne formuláre `docs/team.md`, `evidence/manual/tim-beh.md` a štruktúru tohto súboru.
-- **Čo tím prijal, upravil alebo odmietol:** [doplňte]
-- **Ako bol výsledok overený:** [doplňte, napríklad kto porovnal zoznam so zadaním]
-
 ## 3. Ďalšie použitie AI
 
 [Ak AI významne pomáhala aj pri iných častiach, napríklad pri testovacích prípadoch, matici rizík, kóde automatizácie, README alebo správe, pridajte za každú časť záznam s rovnakými piatimi bodmi. Ak nie, napíšte to sem jednou vetou.]
